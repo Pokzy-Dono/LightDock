@@ -5,7 +5,7 @@ LightDock is a 3D printed MIDI controller for Lightroom Classic: 25 keys, 5 knob
 This repository holds the electronics files: PCB, firmware and layouts.
 The 3D print files (Bambu Studio 3MF) and the PDF assembly guide are on MakerWorld.
 
-- MakerWorld (3D files + PDF guide): https://makerworld.com/en/@Pokzy (search "LightDock")
+- MakerWorld (3D files + PDF guide): https://makerworld.com/en/models/3779894-lightdock-3d-printed-lightroom-midi-controller
 - Full build video: https://youtu.be/i-Yo3bDl9ZE
 
 ## Files
